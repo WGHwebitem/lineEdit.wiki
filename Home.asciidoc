@@ -1,7 +1,2 @@
-1、border-collapse: collapse;  table边框会合并为一个单一的边框；
-2、white-space:nowrap;/*强制不换行*/
-word-wrap: break-word;word-break: normal;/*自动换行*/
-word-break:break-all;/*强制英文单词断行*/
-3、min-height: 最小高度兼容代码
-.minheight500{min-height:500px;height:auto !important;height:500px;overflow:visible;}
+
 
